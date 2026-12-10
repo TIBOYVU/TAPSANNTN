@@ -36,11 +36,12 @@ nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:cent
 nav.solid{background:rgba(94,10,16,.94);box-shadow:0 6px 24px rgba(0,0,0,.25);backdrop-filter:blur(6px)}
 nav b{font-family:'Playfair Display',serif;font-size:19px;white-space:nowrap}
 nav .links{display:flex;gap:4px;overflow-x:auto;margin-left:auto;scrollbar-width:none}
-nav a{color:#FBF6EC;text-decoration:none;font-size:14px;padding:10px 12px;border-radius:30px;white-space:nowrap}
+nav a{flex:none;color:#FBF6EC;text-decoration:none;font-size:14px;padding:10px 12px;border-radius:30px;white-space:nowrap}
 nav a:hover,nav a:focus-visible{background:rgba(255,255,255,.14);outline:none}
-@media(max-width:820px){nav b{display:none}nav .links{margin-left:0}}
+@media(max-width:820px){nav{padding:8px 0}nav b{display:none}nav .links{margin-left:0;width:100%;padding:0 12px;-webkit-mask:linear-gradient(90deg,transparent,#000 14px,#000 calc(100% - 28px),transparent)}nav a{font-size:14px;padding:10px 11px}}
 .credit{position:fixed;right:14px;bottom:14px;z-index:55;background:rgba(94,10,16,.95);color:#F3DFC1;border:1px solid var(--gold);padding:8px 14px;border-radius:12px;font-size:13px;line-height:1.35;text-align:right;box-shadow:0 8px 24px rgba(0,0,0,.3)}
 .credit strong{color:#fff}
+@media(max-width:600px){.credit{right:8px;bottom:8px;padding:5px 9px;font-size:11px;border-radius:9px;opacity:.92}}
 </style>
 <div id="bar"></div>
 <nav id="nav"><b>Ngô Thời Nhiệm · 30 năm</b><div class="links">
@@ -67,7 +68,7 @@ nav a:hover,nav a:focus-visible{background:rgba(255,255,255,.14);outline:none}
 <div class="big" id="n30">30</div>
 <h1>năm thành lập trường</h1>
 <p class="school">Trường Tiểu học, THCS và THPT Ngô Thời Nhiệm</p>
-<p class="yrs">04/1997 – 04/2027</p>
+<p class="yrs">04/1997 <span style="font-family:'Be Vietnam Pro',sans-serif;font-weight:600">–</span> 04/2027</p>
 <p class="slogan">Tự hào quá khứ – Kiến tạo hiện tại – Vững bước tương lai</p>
 <a class="scroll-cue" href="#loi-ngo">Cuộn xuống để đọc ↓</a></div></header>
 <style>
@@ -254,7 +255,7 @@ footer{background:#2A0507;color:#CDB9A4;font-size:13px;padding:22px max(5vw,18px
 @keyframes pop{from{transform:scale(.85);opacity:0}}
 </style>
 <section class="end" id="loi-chuc"><div class="bg"></div><canvas id="fwc"></canvas>
-<div class="in rv"><div class="yr">1997 – 2027</div><h2>Mừng 30 năm Trường Ngô Thời Nhiệm</h2>
+<div class="in rv"><div class="yr">1997<span style="-webkit-text-fill-color:var(--gold2);font-family:'Be Vietnam Pro',sans-serif;font-weight:700"> – </span>2027</div><h2>Mừng 30 năm Trường Ngô Thời Nhiệm</h2>
 <p>Tri ân thầy cô – Tự hào mái trường – Tiếp bước khát vọng vươn tầm</p>
 <button class="fw" id="fwb">Bắn pháo hoa mừng 30 năm</button></div></section>
 <footer>Tập san điện tử chào mừng 30 năm thành lập Trường Ngô Thời Nhiệm · Học sinh thực hiện: <b style="color:#fff">Vũ Nguyễn Tùng Lâm – 11A4</b><br>Nguồn tư liệu và hình ảnh: website ngothoinhiem.edu.vn và fanpage Trường Ngô Thời Nhiệm – Phường Phước Long</footer>
